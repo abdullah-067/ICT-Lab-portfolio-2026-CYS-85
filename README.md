@@ -1,6 +1,6 @@
 # Applications of ICT (CMPE-113L) - Lab Portfolio
 
-**Student Name:** Abdullah Tufail  
+**Student Name:** Abdullah Tufail  Bhutta
 **Registration Number:** 2026-CYS-85  
 **Program:** BS Cybersecurity (Semester 1, Session 2026)  
 **Department:** Department of Computer Engineering, UET Lahore  
